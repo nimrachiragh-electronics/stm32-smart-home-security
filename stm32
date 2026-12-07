@@ -1,0 +1,14 @@
+# STM32 Smart Home Automation and Security System
+
+An STM32C031C6 firmware project that simulates a smart door lock in Wokwi. It uses PWM to control a servo, LEDs to show the system state, and a push button and piezo buzzer for the alarm.
+
+## Features
+
+- Accepts `OPEN`, `CLOSE`, `STATUS`, `ALARM`, and `RESET` over UART at 115200 baud.
+- Warns 7 seconds after unlocking and automatically locks after 10 seconds.
+- Locks the door and sounds the buzzer when the alarm is triggered.
+- Blocks `OPEN` during an active alarm until `RESET` clears it.
+
+## Tools
+
+STM32CubeMX, Visual Studio Code, CMake, and Wokwi.
